@@ -1,0 +1,1 @@
+const menuButton=document.querySelector('.menu-button');const menu=document.querySelector('.menu');const themeButton=document.querySelector('.theme-button');menuButton.addEventListener('click',()=>{const open=menu.classList.toggle('open');menuButton.setAttribute('aria-expanded',String(open))});themeButton.addEventListener('click',()=>document.body.classList.toggle('dark'));

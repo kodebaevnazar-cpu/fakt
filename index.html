@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f3f0e8">
+  <meta name="description" content="ФаКт — простые и точные факты каждый день.">
+  <title>ФаКт — факты, которые стоит знать</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <a class="brand" href="#" aria-label="ФаКт, на главную"><span class="brand-mark">Ф</span><span>ФаКт</span></a>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="menu">Меню</button>
+    <nav class="menu" id="menu" aria-label="Основная навигация">
+      <a href="#about">О проекте</a><a href="#fact">Факт дня</a>
+      <button class="theme-button" type="button" aria-label="Переключить тему">◐</button>
+    </nav>
+  </header>
+  <main>
+    <section class="hero">
+      <p class="eyebrow">ИНФОРМАЦИЯ БЕЗ ШУМА</p>
+      <h1>Мир интереснее,<br>чем кажется.</h1>
+      <p class="intro">Короткие факты из науки, истории и природы — проверенные, понятные и без лишнего.</p>
+      <a class="cta" href="#fact">Узнать факт <span aria-hidden="true">↓</span></a>
+    </section>
+    <section class="fact-section" id="fact">
+      <article class="fact-card">
+        <div class="fact-number">Факт № 001</div>
+        <blockquote>«Мозг человека потребляет примерно пятую часть всей энергии тела — даже в состоянии покоя».</blockquote>
+        <p class="fact-source">Человек и биология</p>
+      </article>
+    </section>
+    <section class="about" id="about">
+      <p class="section-label">О проекте</p>
+      <h2>Мало слов.<br>Много смысла.</h2>
+      <p>ФаКт — ежедневная подборка любопытных и достоверных знаний. Никакой спешки и информационного мусора.</p>
+    </section>
+  </main>
+  <footer><a class="brand footer-brand" href="#"><span class="brand-mark">Ф</span><span>ФаКт</span></a><p>© 2026 ФаКт</p></footer>
+  <script src="script.js"></script>
+</body>
+</html>
